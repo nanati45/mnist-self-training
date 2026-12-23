@@ -1,0 +1,14 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Cached runs & downloaded datasets
+results/
+data/
+*.pkl
+*.pt
+*.pth
+
+# Optional: ignore generated PNGs if keeping only .ipynb and .pdf
+figs/
